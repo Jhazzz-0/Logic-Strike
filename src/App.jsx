@@ -207,7 +207,7 @@ export default function App() {
 
 	<Modal open={creditsOpen} onClose={() => setCreditsOpen(false)}>
   		<h2>Créditos</h2>
-  		<h4>Juego ralizado por el equipo JaVasados de matematica discreta de la universidad Jala University.</h4>
+  		<h4>Juego ralizado por el equipo Unión Sigma de matematica discreta de la universidad Jala University.</h4>
  		 <p>Carolina Vallejos Zambrana</p>
  		 <p>Jhaziel Mamani Marca</p>
  		 <p>Lucas Ivan Carrizo Vega</p>

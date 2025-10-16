@@ -41,6 +41,36 @@ const SET_QS = [
     text: "Si A={1,2,3} y B={2,3,4}, la diferencia A−B es:",
     options: ["{1}", "{2,3}", "{4}", "{1,4}"],
     correct: 0
+  },
+  {
+    text: "Sea A={1,2,3,4}, B={3,4,5,6}. ¿Cuál es A∩B?",
+    options: ["{3,4}", "{1,2}", "{5,6}", "{1,2,5,6}"],
+    correct: 0
+  },
+  {
+    text: "A={x | x es par menor que 6}. ¿Cuál es A?",
+    options: ["{2,4,6}", "{0,2,4}", "{1,3,5}", "{2,4}"],
+    correct: 1
+  },
+  {
+    text: "Si A={a,b,c}, ¿cuántos subconjuntos tiene A?",
+    options: ["3", "6", "7", "8"],
+    correct: 3
+  },
+  {
+    text: "El conjunto vacío se representa como:",
+    options: ["{0}", "{ }", "∅", "B y C son correctas"],
+    correct: 3
+  },
+  {
+    text: "Si A={1,2,3} y B={3,4,5}, ¿cuál es A∪B?",
+    options: ["{1,2,3,4,5}", "{3}", "{1,2,5}", "{1,2,3,5}"],
+    correct: 0
+  },
+  {
+    text: "Si U={1,2,3,4,5,6} y A={2,4,6}, ¿cuál es Aᶜ?",
+    options: ["{1,3,5}", "{2,4,6}", "{1,2,3}", "{3,4,5}"],
+    correct: 0
   }
 ];
 
@@ -85,6 +115,26 @@ const REL_QS = [
     text: "¿Cuál de las siguientes NO es una propiedad de relación?",
     options: ["Idempotente", "Reflexiva", "Simétrica", "Transitiva"],
     correct: 0
+  },
+  {
+    text: "Si R = {(1,1), (2,2), (3,3), (1,2)} sobre A={1,2,3}. ¿R es simétrica?",
+    options: ["Sí", "No", "Solo si agregamos (2,1)", "Depende de A"],
+    correct: 1
+  },
+  {
+    text: "Si R = {(1,2), (2,3), (1,3)}. ¿R es reflexiva?",
+    options: ["Sí", "No", "Solo si agregamos (a,a)", "Depende del conjunto"],
+    correct: 1
+  },
+  {
+    text: "Cuando R = {(1,2), (2,1), (1,3), (3,1)}. ¿Qué propiedad cumple?",
+    options: ["Simétrica", "Reflexiva", "Transitiva", "Antisimétrica"],
+    correct: 0
+  },
+  {
+    text: "Si R = {(1,2), (2,3), (3,1)}. ¿Es transitiva?",
+    options: ["Sí", "No", "Solo si agregamos (1,1)", "Es simétrica"],
+    correct: 1
   }
 ];
 
@@ -118,6 +168,31 @@ const FUNC_QS = [
   {
     text: "Si f(x)=2x y g(x)=x+3, entonces (g∘f)(x) es:",
     options: ["2x+3", "x+6", "2x+6", "x+5"],
+    correct: 0
+  },
+  {
+    text: "Si cada elemento del dominio se asocia con un único elemento del codominio, la función es:",
+    options: ["Inyectiva", "Sobreyectiva", "Biyectiva", "Constante"],
+    correct: 0
+  },
+  {
+    text: "Si todo elemento del codominio tiene al menos una imagen en el dominio, la función es:",
+    options: ["Sobreyectiva", "Inyectiva", "Biyectiva", "No es función"],
+    correct: 0
+  },
+  {
+    text: "Una función es biyectiva si es:",
+    options: [
+      "Inyectiva y Sobreyectiva",
+      "Solo Inyectiva",
+      "Solo Sobreyectiva",
+      "Constante y Simétrica"
+    ],
+    correct: 0
+  },
+{
+    text: "Si dos elementos distintos del dominio se asocian a la misma imagen, la función no es:",
+    options: ["Inyectiva", "Sobreyectiva", "Biyectiva", "Total"],
     correct: 0
   }
 ];
